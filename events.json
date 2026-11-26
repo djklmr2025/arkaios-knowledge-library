@@ -9483,5 +9483,14 @@
       "updated_at": "2026-10-16T19:44:57.651Z",
       "canonical_url": "https://www.facebook.com/arkaiosIA/posts/test_meta_post_1792179897411"
     }
+  },
+  {
+    "id": "evt-1795708220123-36e66cd4",
+    "type": "knowledge.sync.failed",
+    "source": "meta_graph_api",
+    "timestamp": "2026-11-26T15:50:20.123Z",
+    "payload": {
+      "reason": "Falta FACEBOOK_PAGE_TOKEN o FACEBOOK_PAGE_ID (configure en variables de entorno de GitHub Actions o en archivo .env local)."
+    }
   }
 ]

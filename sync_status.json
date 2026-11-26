@@ -1,10 +1,10 @@
 {
-  "token_status": "ACTIVE",
+  "token_status": "MISSING",
   "token_expired": false,
-  "last_error": null,
+  "last_error": "Falta FACEBOOK_PAGE_TOKEN o FACEBOOK_PAGE_ID (configure en variables de entorno de GitHub Actions o en archivo .env local).",
   "error_code": 190,
-  "success": true,
-  "timestamp": "2026-10-16T18:47:51.114Z",
+  "success": false,
+  "timestamp": "2026-11-26T15:50:20.123Z",
   "total_items": 177,
   "added_count": 188,
   "updated_count": 112
