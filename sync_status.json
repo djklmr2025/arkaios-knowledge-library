@@ -1,10 +1,10 @@
 {
-  "token_status": "ERROR",
+  "token_status": "ACTIVE",
   "token_expired": false,
-  "last_error": "Please reduce the amount of data you're asking for, then retry your request",
+  "last_error": null,
   "error_code": 1,
-  "success": false,
-  "timestamp": "2026-12-08T07:58:08.298Z",
+  "success": true,
+  "timestamp": "2026-12-08T19:59:37.453Z",
   "total_items": 232,
   "added_count": 227,
   "updated_count": 73
