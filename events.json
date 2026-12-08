@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-1796583472129-d32783ea",
-    "type": "knowledge.post.updated",
-    "source": "meta_graph_api",
-    "timestamp": "2026-12-06T18:57:52.129Z",
-    "payload": {
-      "item_id": "meta-776644758860856_122179320614989266",
-      "meta_post_id": "776644758860856_122179320614989266",
-      "title": "La IA le está haciendo esto a Linux (y parece inventado)",
-      "content_hash": "fce83fb5822502cee5e26fe5f2530fcc46a5ca8d76d382ddebf105f3a0cbac83",
-      "updated_at": "2026-12-06T18:57:52.129Z",
-      "canonical_url": "https://www.facebook.com/122184955454989266/posts/122179320614989266"
-    }
-  },
-  {
     "id": "evt-1796583472135-3c259333",
     "type": "knowledge.post.updated",
     "source": "meta_graph_api",
@@ -16241,6 +16227,16 @@
       "published_at": "2026-10-13T18:23:20.000Z",
       "captured_at": "2026-12-07T22:51:36.132Z",
       "canonical_url": "https://www.facebook.com/122184955454989266/posts/122178436358989266"
+    }
+  },
+  {
+    "id": "evt-1796716688299-88a9ec83",
+    "type": "knowledge.sync.failed",
+    "source": "meta_graph_api",
+    "timestamp": "2026-12-08T07:58:08.299Z",
+    "payload": {
+      "error_code": 1,
+      "reason": "Please reduce the amount of data you're asking for, then retry your request"
     }
   }
 ]
