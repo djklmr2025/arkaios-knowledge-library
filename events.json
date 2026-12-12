@@ -1,22 +1,5 @@
 [
   {
-    "id": "evt-1796790876418-a9481e9b",
-    "type": "knowledge.post.created",
-    "source": "meta_graph_api",
-    "timestamp": "2026-12-09T04:34:36.418Z",
-    "payload": {
-      "item_id": "meta-776644758860856_122179320938989266",
-      "meta_post_id": "776644758860856_122179320938989266",
-      "title": "ARKAIOS Reel / Video #989266",
-      "category": "Sovereign Knowledge & Systems",
-      "content_type": "video",
-      "content_hash": "e45ff08aff32dc462a922cb985b5a52a223d661599509dafc8fb0cffeb2fac9d",
-      "published_at": "2026-10-20T04:55:03.000Z",
-      "captured_at": "2026-12-09T04:34:36.417Z",
-      "canonical_url": "https://www.facebook.com/122184955454989266/posts/122179320938989266"
-    }
-  },
-  {
     "id": "evt-1796790876424-ab518713",
     "type": "knowledge.post.created",
     "source": "meta_graph_api",
@@ -16225,6 +16208,16 @@
     "type": "knowledge.sync.failed",
     "source": "meta_graph_api",
     "timestamp": "2026-12-11T15:56:48.263Z",
+    "payload": {
+      "error_code": 1,
+      "reason": "Please reduce the amount of data you're asking for, then retry your request"
+    }
+  },
+  {
+    "id": "evt-1797062248725-17bf2b3a",
+    "type": "knowledge.sync.failed",
+    "source": "meta_graph_api",
+    "timestamp": "2026-12-12T07:57:28.726Z",
     "payload": {
       "error_code": 1,
       "reason": "Please reduce the amount of data you're asking for, then retry your request"
