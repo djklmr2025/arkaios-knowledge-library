@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-1796790876434-a0f5fd61",
-    "type": "knowledge.post.updated",
-    "source": "meta_graph_api",
-    "timestamp": "2026-12-09T04:34:36.434Z",
-    "payload": {
-      "item_id": "meta-776644758860856_122179320518989266",
-      "meta_post_id": "776644758860856_122179320518989266",
-      "title": "Qué Ocurre Cuando Finalmente Ves El Juego Tal Como Es - Maquiavelo",
-      "content_hash": "5fdb488fbde1f4e72db7c231b431143a4f3e64e3e14aab0f9b6e65aa618ddee4",
-      "updated_at": "2026-12-09T04:34:36.434Z",
-      "canonical_url": "https://www.facebook.com/122184955454989266/posts/122179320518989266"
-    }
-  },
-  {
     "id": "evt-1796790876437-83a7e851",
     "type": "knowledge.post.created",
     "source": "meta_graph_api",
@@ -16207,6 +16193,16 @@
     "type": "knowledge.sync.failed",
     "source": "meta_graph_api",
     "timestamp": "2026-12-13T10:17:25.447Z",
+    "payload": {
+      "error_code": 1,
+      "reason": "Please reduce the amount of data you're asking for, then retry your request"
+    }
+  },
+  {
+    "id": "evt-1797213872721-c329824c",
+    "type": "knowledge.sync.failed",
+    "source": "meta_graph_api",
+    "timestamp": "2026-12-14T02:04:32.721Z",
     "payload": {
       "error_code": 1,
       "reason": "Please reduce the amount of data you're asking for, then retry your request"
