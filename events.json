@@ -1,19 +1,5 @@
 [
   {
-    "id": "evt-1796790876444-5c06c141",
-    "type": "knowledge.post.updated",
-    "source": "meta_graph_api",
-    "timestamp": "2026-12-09T04:34:36.444Z",
-    "payload": {
-      "item_id": "meta-776644758860856_122179317200989266",
-      "meta_post_id": "776644758860856_122179317200989266",
-      "title": "Hack via SQL",
-      "content_hash": "4d558074ac14d381de78f00b3256300bf51a495ffe700833cc294ff341a765cc",
-      "updated_at": "2026-12-09T04:34:36.444Z",
-      "canonical_url": "https://www.facebook.com/reel/1629824128522296/"
-    }
-  },
-  {
     "id": "evt-1796790876447-e45b46f1",
     "type": "knowledge.post.created",
     "source": "meta_graph_api",
@@ -16196,6 +16182,16 @@
     "type": "knowledge.sync.failed",
     "source": "meta_graph_api",
     "timestamp": "2026-12-14T17:17:33.850Z",
+    "payload": {
+      "error_code": 1,
+      "reason": "Please reduce the amount of data you're asking for, then retry your request"
+    }
+  },
+  {
+    "id": "evt-1797341038866-d07e2cde",
+    "type": "knowledge.sync.failed",
+    "source": "meta_graph_api",
+    "timestamp": "2026-12-15T13:23:58.866Z",
     "payload": {
       "error_code": 1,
       "reason": "Please reduce the amount of data you're asking for, then retry your request"
